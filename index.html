@@ -20,7 +20,45 @@ dialog{border:none;background:transparent;max-width:96vw;max-height:96vh;padding
 .video{max-width:320px;border-radius:10px;overflow:hidden;background:#000}.video video{width:100%;display:block;aspect-ratio:9/16}.langs{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none;padding:0;margin-top:1.2rem}.langs li{font-family:var(--display);font-weight:500;font-size:.98rem;border:1.5px solid var(--river);color:var(--river);border-radius:999px;padding:.35rem 1rem}.featured-languages .language-layout{display:grid;grid-template-columns:minmax(220px,320px) 1fr;gap:2.5rem;align-items:center}@media(max-width:700px){.featured-languages .language-layout{grid-template-columns:1fr}}
 .service-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.service-card{border:1px solid var(--line);border-radius:14px;background:var(--panel);overflow:hidden}.service-card summary{cursor:pointer;list-style:none;padding:1.2rem 1.3rem;display:flex;flex-direction:column;gap:.35rem}.service-card summary::-webkit-details-marker{display:none}.service-card summary:after{content:"＋";font-family:var(--display);font-size:1.2rem;color:var(--river);align-self:flex-end;margin-top:-1.8rem}.service-card[open] summary:after{content:"−"}.service-card summary h3{padding-right:1.5rem}.service-card .card-content{padding:0 1.3rem 1.3rem}.service-card .proof{grid-template-columns:1fr;margin-top:1rem}.service-card .proof img{max-height:340px;object-fit:contain;background:var(--paper)}@media(max-width:650px){.service-cards{grid-template-columns:1fr}}
 .resume{display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:2.5rem;align-items:center}.resume a.thumb{display:block;border:1px solid var(--line);border-radius:6px;overflow:hidden}.resume img{width:100%;display:block}.resume .cta{margin-top:1.4rem}@media(max-width:700px){.resume{grid-template-columns:1fr}.resume a.thumb{max-width:300px}}
-.contact{background:var(--ink);color:var(--paper);border-top:none}.contact h2{color:var(--paper)}.contact a.mail{font-family:var(--display);font-weight:700;font-size:clamp(1.25rem,3.5vw,2rem);text-decoration-color:var(--brass);text-underline-offset:8px;overflow-wrap:anywhere}.contact ul{list-style:none;padding:0;display:flex;gap:.6rem 2rem;margin-top:1.4rem;flex-wrap:wrap;font-family:var(--display)}footer{padding:1.5rem 0;font-size:.9rem;color:var(--muted);text-align:center}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.contact{background:var(--ink);color:var(--paper);border-top:none}.contact h2{color:var(--paper)}.contact a.mail{font-family:var(--display);font-weight:700;font-size:clamp(1.25rem,3.5vw,2rem);text-decoration-color:var(--brass);text-underline-offset:8px;overflow-wrap:anywhere}.contact ul{list-style:none;padding:0;display:flex;gap:.6rem 2rem;margin-top:1.4rem;flex-wrap:wrap;font-family:var(--display)}footer{padding:1.5rem 0;font-size:.9rem;color:var(--muted);text-align:center}/* Visual polish: emerald, cream, sage and peach palette */
+:root{--paper:#FFF9F0;--ink:#173D32;--muted:#52665C;--river:#315E49;--brass:#B97845;--line:#D8B995;--panel:#F3E9DC;--display:'Newsreader',Georgia,serif;--body:'Newsreader',Georgia,serif;--emerald:#174B3B;--sage:#DCE8D5;--peach:#FBE3D0;--cream:#FFF9F0;--caramel:#C58B5B}
+body{background:var(--cream);font-family:var(--body)}
+.nav{background:var(--cream);border-bottom:1px solid #E2CBB3}
+.nav strong,.nav ul,.btn,.when,.langs li,.contact ul{font-family:var(--body)}
+.hero{background:var(--emerald);color:#FFF9F0;padding-block:3rem 1.6rem}
+.hero .lead{color:#E5EFE8}
+.hero .btn{border-color:#F3D7B9;color:#FFF9F0}
+.hero .btn.solid{background:#FFF9F0;color:var(--emerald);border-color:#FFF9F0}
+.hero .btn:hover{border-color:#E7B98D}
+.portrait{border-radius:22px;max-width:370px;border:2px solid var(--caramel);padding:5px;background:var(--cream)}
+.portrait img{border-radius:15px}
+.proof-strip{background:var(--cream);padding:1rem 1.5rem 1.6rem}
+.proof-pill{background:#F4E9DC;border-color:var(--caramel);color:var(--emerald)}
+section{padding-block:3.2rem;border-top:1px solid #E4CFB9}
+section h2,section h3,.hero h1{font-family:'Newsreader',Georgia,serif}
+h2{font-weight:500;letter-spacing:-.015em}
+h3{font-weight:500}
+#about,#work,#media,#resume{background:var(--cream)}
+#education,#languages{background:var(--sage)}
+#service{background:var(--peach)}
+#contact{background:var(--emerald);color:var(--cream)}
+#contact h2{color:var(--cream)}
+figure img,.resume a.thumb{border:1.5px solid var(--caramel);border-radius:12px;overflow:hidden}
+figure img{padding:3px;background:var(--cream)}
+.resume a.thumb{padding:3px;background:var(--cream)}
+.resume img{border-radius:8px}
+.video{border:1.5px solid var(--caramel);padding:3px;border-radius:13px}
+.video video{border-radius:9px}
+.service-card{background:rgba(255,249,240,.72);border:1.5px solid var(--caramel)}
+.service-card summary:after{color:var(--emerald)}
+.timeline{border-left-color:var(--caramel)}
+.timeline>li::before{background:var(--caramel)}
+.when,.langs li{color:var(--emerald)}
+.langs li{border-color:var(--emerald)}
+.contact a.mail{color:var(--cream)}
+footer{background:var(--cream)}
+@media(max-width:800px){.hero{padding-block:2.5rem 1.2rem}.hero .wrap{gap:1.4rem}.portrait{max-width:300px}.proof-strip{padding-bottom:1.2rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <header class="nav"><div class="wrap"><strong>Etimofon Goodness</strong><nav aria-label="Main"><ul><li><a href="#about">About</a></li><li><a href="#education">Education</a></li><li><a href="#work">Work</a></li><li><a href="#media">Media</a></li><li><a href="#service">Service</a></li><li><a href="#languages">Languages</a></li><li><a href="#resume">Resume</a></li><li><a href="#contact">Contact</a></li></ul></nav></div></header>
 <main>
@@ -42,3 +80,4 @@ dialog{border:none;background:transparent;max-width:96vw;max-height:96vh;padding
 </main><footer>&copy; <span id="y">2026</span> Etimofon Goodness</footer><dialog id="lb" aria-label="Image preview"><img alt=""><button type="button" aria-label="Close image">Close</button></dialog>
 <script>document.getElementById('y').textContent=new Date().getFullYear();const lb=document.getElementById('lb'),lightboxImage=lb.querySelector('img');document.querySelectorAll('a.zoom').forEach(link=>link.addEventListener('click',event=>{event.preventDefault();lightboxImage.src=link.href;lightboxImage.alt=link.querySelector('img').alt;lb.showModal()}));lb.querySelector('button').addEventListener('click',()=>lb.close());lb.addEventListener('click',event=>{if(event.target===lb)lb.close()});</script>
 </body></html>
+
