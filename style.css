@@ -10,7 +10,7 @@ header{position:sticky;top:0;z-index:10;background:rgba(255,249,240,.97);border-
 .header-inner{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-block:.8rem}
 .brand{font-weight:700;text-decoration:none;font-size:1.1rem}
 .menu{position:relative}
-.menu summary{list-style:none;cursor:pointer;border:1px solid var(--caramel);border-radius:999px;padding:.45rem 1rem;font-weight:600}
+.menu summary{list-style:none;cursor:pointer;border:1px solid var(--caramel);border-radius:999px;padding:.34rem .82rem;font-weight:600;font-size:.96rem;letter-spacing:.01em}
 .menu summary::-webkit-details-marker{display:none}
 .menu summary:after{content:"⌄";padding-left:.5rem}
 .menu[open] summary:after{content:"⌃"}
@@ -66,7 +66,7 @@ footer{padding:1.2rem;text-align:center;color:var(--muted);font-size:.9rem}
 @media(max-width:700px){.hero-grid,.grid,.photo-grid,.resume{grid-template-columns:1fr}.portrait{margin:0;max-width:300px}.content{padding:2.3rem 0}.menu-links{right:0}body:before{background-size:auto 55vh;opacity:.03}}
 
 /* Homepage showcase additions */
-.site-header{transition:transform .35s ease,opacity .35s ease}
+.site-header{transition:transform .35s ease,opacity .35s ease;will-change:transform,opacity}
 .site-header.header-hidden{transform:translateY(-110%);opacity:0;pointer-events:none}
 .eyebrow{text-transform:uppercase;letter-spacing:.13em;font:600 .78rem/1.4 var(--serif);margin-bottom:.8rem;color:#E7C7A6}
 .dark-eyebrow{color:#94623F}
@@ -105,3 +105,8 @@ footer{padding:1.2rem;text-align:center;color:var(--muted);font-size:.9rem}
 .closing-cta p{color:#E5EFE8;max-width:58ch}
 @media(max-width:760px){.home-section{padding:2.8rem 0}.language-feature,.skills-feature{grid-template-columns:1fr;gap:1.3rem}.home-video{max-width:280px}.impact-grid,.highlight-grid{grid-template-columns:1fr}.impact-card{display:grid;grid-template-columns:115px 1fr;align-items:stretch}.impact-card>img{height:100%;min-height:150px}.impact-body{padding:.85rem}.impact-body h3{font-size:1.12rem}.impact-body p{font-size:.95rem}.closing-cta{align-items:flex-start;flex-direction:column}.quote-card{font-size:1.1rem}}
 @media(prefers-reduced-motion:reduce){.site-header{transition:none}}
+
+/* Compact, discreet navigation and gentle section accents */
+.menu-links{z-index:20}
+.menu summary:focus-visible{outline:2px solid var(--caramel);outline-offset:3px}
+@media(max-width:520px){.brand{font-size:1rem}.menu summary{padding:.3rem .72rem;font-size:.92rem}.menu-links{min-width:190px}}

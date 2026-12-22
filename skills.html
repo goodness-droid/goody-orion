@@ -4,7 +4,36 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css"></head><body>
-<header><div class="wrap header-inner"><a class="brand" href="index.html">Etimofon Goodness</a><details class="menu"><summary>Explore portfolio</summary><nav class="menu-links" aria-label="Portfolio pages"><a href="index.html">Home</a><a href="about.html">About</a><a href="education.html">Education</a><a href="work.html">Work</a><a href="service.html">Volunteering</a><a href="media.html">Media</a><a href="languages.html">Languages</a><a href="skills.html" aria-current="page">Skills</a><a href="resume.html">Resume</a><a href="contact.html">Contact</a></nav></details></div></header>
-<main><section class="content cream"><div class="wrap"><h2>Skills and creative strengths</h2><div class="grid"><article class="card"><h3>Canva and visual design</h3><p>Highly proficient in Canva and graphic design, creating clear, engaging visual content for communication, branding and digital platforms.</p></article><article class="card"><h3>Communication</h3><p>Public speaking, writing, content development and audience-focused communication.</p></article><article class="card"><h3>Customer service</h3><p>Customer engagement, lead acquisition, relationship management and handling enquiries.</p></article><article class="card"><h3>Research and analysis</h3><p>Historical research, international affairs, sociopolitical analysis and contextual thinking.</p></article></div></div></section></main><footer>© <span id="year">2026</span> Etimofon Goodness</footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();document.addEventListener('click',e=>{const menu=document.querySelector('.menu');if(menu.open&&!menu.contains(e.target))menu.open=false;});</script>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html">Etimofon Goodness</a><details class="menu"><summary>Explore</summary><nav class="menu-links" aria-label="Portfolio pages"><a href="index.html">Home</a><a href="about.html">About</a><a href="education.html">Education</a><a href="work.html">Work</a><a href="service.html">Volunteering</a><a href="media.html">Media</a><a href="languages.html">Languages</a><a href="skills.html" aria-current="page">Skills</a><a href="resume.html">Resume</a><a href="contact.html">Contact</a></nav></details></div></header>
+<main><section class="content cream"><div class="wrap"><h2>🎨 Skills and creative strengths</h2><div class="grid"><article class="card"><h3>Canva and visual design</h3><p>Highly proficient in Canva and graphic design, creating clear, engaging visual content for communication, branding and digital platforms.</p></article><article class="card"><h3>Communication</h3><p>Public speaking, writing, content development and audience-focused communication.</p></article><article class="card"><h3>Customer service</h3><p>Customer engagement, lead acquisition, relationship management and handling enquiries.</p></article><article class="card"><h3>Research and analysis</h3><p>Historical research, international affairs, sociopolitical analysis and contextual thinking.</p></article></div></div></section></main><footer>© <span id="year">2026</span> Etimofon Goodness</footer>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+const header = document.querySelector('.site-header');
+const menu = document.querySelector('.menu');
+let previousY = window.scrollY;
+
+// Close the dropdown as soon as a visitor chooses a page.
+menu.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    menu.open = false;
+    header.classList.add('header-hidden');
+  });
+});
+
+// Keep the page clean while scrolling down; reveal the header when scrolling up.
+window.addEventListener('scroll', () => {
+  const currentY = window.scrollY;
+  if (menu.open && currentY > previousY) menu.open = false;
+  if (currentY < 80 || currentY < previousY - 4) {
+    header.classList.remove('header-hidden');
+  } else if (currentY > previousY + 4) {
+    header.classList.add('header-hidden');
+  }
+  previousY = currentY;
+}, { passive: true });
+
+document.addEventListener('click', event => {
+  if (menu.open && !menu.contains(event.target)) menu.open = false;
+});
+</script>
 </body></html>
